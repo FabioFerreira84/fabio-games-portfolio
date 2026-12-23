@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fabio Labs — Indie Games Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand-row">
+          <div>
+            <p class="eyebrow">FABIO LABS · INDIE STUDIO</p>
+            <h1 id="heroTitle">Catálogo de Jogos</h1>
+            <p id="heroSub" class="subtitle">
+              Projetos jogáveis direto no navegador, sincronizados automaticamente dos repositórios locais.
+            </p>
+          </div>
+          <button id="langToggle" class="lang-btn" type="button">EN</button>
+        </div>
+        <div id="statsBar" class="stats-bar"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="toolbar">
+        <div id="filters" class="filters"></div>
+        <input id="searchInput" class="search" type="search" placeholder="Buscar jogo ou gênero..." />
+      </div>
+      <section id="grid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <footer class="footer">
+      <span id="syncStamp"></span>
+      <span>·</span>
+      <a href="https://github.com/FabioFerreira84" target="_blank" rel="noreferrer">GitHub</a>
+      <span>·</span>
+      <a href="https://fabioferreira84.itch.io" target="_blank" rel="noreferrer">itch.io</a>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
