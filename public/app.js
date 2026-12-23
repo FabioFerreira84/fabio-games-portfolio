@@ -122,7 +122,11 @@ function renderGrid() {
     .map((g) => {
       const m = g.metrics;
       const cover = g.coverUrl
-        ? `<img src="${g.coverUrl}" alt="${g.title}" loading="lazy" />`
+        ? `<img class="cover-static" src="${g.coverUrl}" alt="${g.title}" loading="lazy" />${
+            g.gifUrl
+              ? `<img class="cover-gif" src="${g.gifUrl}" alt="${g.title} gameplay" loading="lazy" />`
+              : ""
+          }`
         : `<div class="cover-fallback">${g.title}</div>`;
       const steamBadge = g.tier === "steam-candidate" ? `<span class="badge steam">${c.badges.steam}</span>` : "";
       const statusBadge =

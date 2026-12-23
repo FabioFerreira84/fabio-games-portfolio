@@ -43,6 +43,7 @@ CATALOG = [
         "itchUrl": "https://fabioferreira84.itch.io/professor-fc",
         "githubUrl": "https://github.com/FabioFerreira84/professor-fc",
         "coverCandidates": ["itch-assets/professor-fc-cover.png"],
+        "gifCandidates": ["itch-assets/professor-fc-preview.gif"],
         "accent": "#f5c542",
     },
     {
@@ -188,6 +189,14 @@ def main() -> None:
                 shutil.copy2(cand, dst)
                 cover_url = f"./covers/{dst.name}"
                 break
+        gif_url = ""
+        for rel in item.get("gifCandidates", [f"itch-assets/{item['slug']}-preview.gif"]):
+            cand = repo / rel
+            if cand.exists():
+                dst = COVERS_DIR / f"{item['slug']}-preview.gif"
+                shutil.copy2(cand, dst)
+                gif_url = f"./covers/{dst.name}"
+                break
         games.append(
             {
                 "slug": item["slug"],
@@ -200,6 +209,7 @@ def main() -> None:
                 "itchUrl": item["itchUrl"],
                 "githubUrl": item["githubUrl"],
                 "coverUrl": cover_url,
+                "gifUrl": gif_url,
                 "accent": item["accent"],
                 "commit": commit_hash,
                 "updatedAt": commit_date,
