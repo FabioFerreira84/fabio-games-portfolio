@@ -1,14 +1,14 @@
 {
   "owner": "Fabio Ferreira",
   "brand": "Fabio Labs — Indie Games",
-  "generatedAt": "2026-12-23 14:23 UTC",
+  "generatedAt": "2026-12-25 19:48 UTC",
   "totals": {
     "games": 6,
-    "published": 3,
+    "published": 6,
     "steamCandidates": 2,
-    "audioFiles": 12,
-    "testFiles": 17,
-    "srcLines": 46923
+    "audioFiles": 18,
+    "testFiles": 27,
+    "srcLines": 55722
   },
   "games": [
     {
@@ -30,12 +30,12 @@
       "coverUrl": "./covers/pachinko-defense.png",
       "gifUrl": "",
       "accent": "#22d3ee",
-      "commit": "bb7a4b9",
-      "updatedAt": "2026-12-23",
+      "commit": "0a12339",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 26,
-        "srcLines": 4852,
-        "testFiles": 7,
+        "srcFiles": 28,
+        "srcLines": 5745,
+        "testFiles": 8,
         "images": 3,
         "audioFiles": 6
       }
@@ -59,12 +59,12 @@
       "coverUrl": "./covers/professor-fc.png",
       "gifUrl": "",
       "accent": "#f5c542",
-      "commit": "22977ce",
-      "updatedAt": "2026-12-23",
+      "commit": "6894373",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 47,
-        "srcLines": 23411,
-        "testFiles": 4,
+        "srcFiles": 62,
+        "srcLines": 25557,
+        "testFiles": 6,
         "images": 0,
         "audioFiles": 6
       }
@@ -81,21 +81,21 @@
         "en": "American-style basketball sim with trade rules, roster fit chemistry, and live court view."
       },
       "tier": "portfolio",
-      "itchStatus": "draft",
+      "itchStatus": "published",
       "liveUrl": "https://hardwood-coach.pachinko-defense.workers.dev",
       "itchUrl": "https://fabioferreira84.itch.io/hardwood-coach",
       "githubUrl": "https://github.com/FabioFerreira84/hardwood-coach",
       "coverUrl": "./covers/hardwood-coach.png",
       "gifUrl": "",
       "accent": "#f97316",
-      "commit": "92d9bb7",
-      "updatedAt": "2026-12-23",
+      "commit": "14c53f5",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 33,
-        "srcLines": 7444,
-        "testFiles": 1,
+        "srcFiles": 43,
+        "srcLines": 10234,
+        "testFiles": 4,
         "images": 0,
-        "audioFiles": 0
+        "audioFiles": 6
       }
     },
     {
@@ -117,12 +117,12 @@
       "coverUrl": "./covers/protocolo-zero.png",
       "gifUrl": "",
       "accent": "#38bdf8",
-      "commit": "c5e21f4",
-      "updatedAt": "2026-12-22",
+      "commit": "a8ed753",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 17,
-        "srcLines": 5225,
-        "testFiles": 2,
+        "srcFiles": 22,
+        "srcLines": 6269,
+        "testFiles": 3,
         "images": 36,
         "audioFiles": 0
       }
@@ -139,19 +139,19 @@
         "en": "Fast-paced canyon river jet fighter arcade action with procedural generation."
       },
       "tier": "portfolio",
-      "itchStatus": "draft",
+      "itchStatus": "published",
       "liveUrl": "https://operacao-rasante.pachinko-defense.workers.dev",
       "itchUrl": "https://fabioferreira84.itch.io/operacao-rasante",
       "githubUrl": "https://github.com/FabioFerreira84/operacao-rasante",
       "coverUrl": "./covers/operacao-rasante.png",
       "gifUrl": "",
       "accent": "#fb923c",
-      "commit": "08da92b",
-      "updatedAt": "2026-12-23",
+      "commit": "fa7752d",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 8,
-        "srcLines": 3527,
-        "testFiles": 1,
+        "srcFiles": 17,
+        "srcLines": 4555,
+        "testFiles": 3,
         "images": 0,
         "audioFiles": 0
       }
@@ -168,19 +168,19 @@
         "en": "Neon brick-breaker built with Phaser and a pure tested simulation core."
       },
       "tier": "portfolio",
-      "itchStatus": "draft",
+      "itchStatus": "published",
       "liveUrl": "https://breakout-arcade.pachinko-defense.workers.dev",
       "itchUrl": "https://fabioferreira84.itch.io/breakout-arcade",
       "githubUrl": "https://github.com/FabioFerreira84/breakout-arcade",
       "coverUrl": "./covers/breakout-arcade.png",
       "gifUrl": "",
       "accent": "#c084fc",
-      "commit": "86a1560",
-      "updatedAt": "2026-12-21",
+      "commit": "424b823",
+      "updatedAt": "2026-12-25",
       "metrics": {
-        "srcFiles": 10,
-        "srcLines": 2464,
-        "testFiles": 2,
+        "srcFiles": 12,
+        "srcLines": 3362,
+        "testFiles": 3,
         "images": 0,
         "audioFiles": 0
       }
