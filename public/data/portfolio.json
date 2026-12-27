@@ -1,7 +1,7 @@
 {
   "owner": "Fabio Ferreira",
   "brand": "Fabio Labs — Indie Games",
-  "generatedAt": "2026-12-27 03:45 UTC",
+  "generatedAt": "2026-12-27 03:46 UTC",
   "totals": {
     "games": 6,
     "published": 6,
@@ -57,7 +57,7 @@
       "itchUrl": "https://fabioferreira84.itch.io/professor-fc",
       "githubUrl": "https://github.com/FabioFerreira84/professor-fc",
       "coverUrl": "./covers/professor-fc.png",
-      "gifUrl": "",
+      "gifUrl": "./covers/professor-fc-preview.webp",
       "accent": "#f5c542",
       "commit": "ef579c0",
       "updatedAt": "2026-12-27",

@@ -43,7 +43,7 @@ CATALOG = [
         "itchUrl": "https://fabioferreira84.itch.io/professor-fc",
         "githubUrl": "https://github.com/FabioFerreira84/professor-fc",
         "coverCandidates": ["itch-assets/professor-fc-cover.png"],
-        "gifCandidates": ["itch-assets/professor-fc-preview.gif"],
+        "gifCandidates": ["itch-assets/professor-fc-preview.webp", "itch-assets/professor-fc-preview.gif"],
         "accent": "#f5c542",
     },
     {
