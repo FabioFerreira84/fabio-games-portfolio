@@ -74,7 +74,7 @@ CATALOG = [
         },
         "tier": "portfolio",
         "itchStatus": "published",
-        "liveUrl": "",
+        "liveUrl": "https://protocolo-zero.pachinko-defense.workers.dev",
         "itchUrl": "https://fabioferreira84.itch.io/protocolo-zero",
         "githubUrl": "https://github.com/FabioFerreira84/protocolo-zero",
         "coverCandidates": ["itch-assets/protocolo-zero-cover.png"],
@@ -190,10 +190,13 @@ def main() -> None:
                 cover_url = f"./covers/{dst.name}"
                 break
         gif_url = ""
-        for rel in item.get("gifCandidates", [f"itch-assets/{item['slug']}-preview.gif"]):
+        for rel in item.get(
+            "gifCandidates",
+            [f"itch-assets/{item['slug']}-preview.webp", f"itch-assets/{item['slug']}-preview.gif"],
+        ):
             cand = repo / rel
             if cand.exists():
-                dst = COVERS_DIR / f"{item['slug']}-preview.gif"
+                dst = COVERS_DIR / f"{item['slug']}-preview{cand.suffix.lower()}"
                 shutil.copy2(cand, dst)
                 gif_url = f"./covers/{dst.name}"
                 break
