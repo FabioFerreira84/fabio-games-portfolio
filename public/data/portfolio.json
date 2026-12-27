@@ -1,7 +1,7 @@
 {
   "owner": "Fabio Ferreira",
   "brand": "Fabio Labs — Indie Games",
-  "generatedAt": "2026-12-25 19:48 UTC",
+  "generatedAt": "2026-12-27 03:20 UTC",
   "totals": {
     "games": 6,
     "published": 6,
@@ -30,8 +30,8 @@
       "coverUrl": "./covers/pachinko-defense.png",
       "gifUrl": "",
       "accent": "#22d3ee",
-      "commit": "2554986",
-      "updatedAt": "2026-12-26",
+      "commit": "2a730fd",
+      "updatedAt": "2026-12-27",
       "metrics": {
         "srcFiles": 28,
         "srcLines": 5745,
@@ -111,14 +111,14 @@
       },
       "tier": "portfolio",
       "itchStatus": "published",
-      "liveUrl": "",
+      "liveUrl": "https://protocolo-zero.pachinko-defense.workers.dev",
       "itchUrl": "https://fabioferreira84.itch.io/protocolo-zero",
       "githubUrl": "https://github.com/FabioFerreira84/protocolo-zero",
       "coverUrl": "./covers/protocolo-zero.png",
       "gifUrl": "",
       "accent": "#38bdf8",
-      "commit": "ce23e4b",
-      "updatedAt": "2026-12-26",
+      "commit": "a678bd2",
+      "updatedAt": "2026-12-27",
       "metrics": {
         "srcFiles": 22,
         "srcLines": 6269,
